@@ -1,6 +1,6 @@
 <img width="100%" src="assets/sunset.png" alt="Mahdiyar — a pixel sunset over the city, drawn in Python">
 
-**سلام, I’m Mahdiyar.** I built a desktop assistant that can switch from English to Persian halfway through a reply. I also figured out how to fit a TikTok feed into a single HTML file you can open on airplane mode.
+**Hey, I’m Mahdiyar.** I built a desktop assistant that can switch from English to Persian halfway through a reply. I also figured out how to fit a TikTok feed into a single HTML file you can open in airplane mode.
 
 <a href="https://github.com/calledLifelss/Jarvis"><img width="100%" src="assets/Jarvis.svg" alt="Jarvis — offline speech recognition and spoken replies in English and Persian"></a>
 

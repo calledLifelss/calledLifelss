@@ -67,9 +67,11 @@ project('watch-on-the-go','Watch On The Go','#ff9c86','PYTHON + ANDROID','One fi
 
 orbit = '<g transform="translate(270 94) rotate(-13)">'
 for i, color in enumerate(['#fe95a1','#ffdb99','#83d9ff','#c9afff']):
-    orbit += f'''<g transform="scale(1 .34)"><circle r="{66+i*42}" fill="none" stroke="#e2caff" opacity=".5" stroke-width="2"/>
-<g><ellipse cx="{66+i*42}" rx="{7+i}" ry="{(7+i)/.34}" fill="{color}"/>
-<animateTransform attributeName="transform" type="rotate" from="{i*137}" to="{360+i*137}" dur="{9+i*6}s" repeatCount="indefinite"/></g></g>'''
+    a = 66+i*42
+    b = a*.34
+    path = f'M{a} 0 A{a} {b} 0 1 1 {-a} 0 A{a} {b} 0 1 1 {a} 0Z'
+    orbit += f'''<path d="{path}" fill="none" stroke="#e2caff" opacity=".5" stroke-width="1.4"/>
+<circle r="{7+i}" fill="{color}"><animateMotion path="{path}" begin="-{i*5}s" dur="{9+i*6}s" repeatCount="indefinite"/></circle>'''
 orbit += '<circle r="48" fill="url(#accent)"/><circle cx="-16" cy="-19" r="6" opacity=".45"/></g>'
 project('cosmic-explorer','Cosmic Explorer','#c9a5ff','THREE.JS + WEBGL','Fly through the solar system in 3D.',orbit)
 
